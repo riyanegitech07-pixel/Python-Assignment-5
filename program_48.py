@@ -1,0 +1,13 @@
+"""Assignment 5 - Program 48: Demonstrate os.path.exists() and getsize()."""
+
+# Demonstrate os.path.exists() and os.path.getsize()
+import os
+path = input("Enter file or directory path: ")
+if os.path.exists(path):
+    print("Path exists.")
+    if os.path.isfile(path):
+        print("Size in bytes:", os.path.getsize(path))
+    else:
+        print("The path is not a regular file; size is not displayed.")
+else:
+    print("Path does not exist.")
